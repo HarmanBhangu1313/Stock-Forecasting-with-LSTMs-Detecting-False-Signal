@@ -7,3 +7,4 @@ scipy
 tensorflow==2.22.0
 keras==3.16.0
 jupyter
+yfinance  # only needed to re-download data/GOOGL_2005_2025.csv
